@@ -1,0 +1,13 @@
+[ {
+  "timestamp" : "10:00:01",
+  "message" : "User Login Request",
+  "serverName" : "server1"
+}, {
+  "timestamp" : "10:05:30",
+  "message" : "UI Button Clicked",
+  "serverName" : "server1"
+}, {
+  "timestamp" : "11:05:05",
+  "message" : "Checkout",
+  "serverName" : "server1"
+} ]
